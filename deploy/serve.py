@@ -47,8 +47,8 @@ def published_file(path):
         file = ROOT / path.lstrip("/")
     elif re.fullmatch(r"/media/hero/ours_vbench_long_\d+_seed\d+\.mp4", path):
         file = ROOT / path.lstrip("/")
-    elif path.startswith("/images/t2i/"):
-        return images.image_file(IMAGE_FOLDER, path.removeprefix("/images/t2i/"))
+    elif path.startswith(("/images/t2i/", "/media/t2i/")):
+        return images.image_file(IMAGE_FOLDER, path.split("/", 3)[3])
     else:
         return None
     return file if file.resolve() == file else None

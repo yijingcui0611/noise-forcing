@@ -300,9 +300,6 @@ wallSizeObserver.observe(wallGrid);
 for (const track of wallTracks) wallSizeObserver.observe(track);
 updateFeaturePlayback();
 
-function mediaUrl(sample) {
-  return location.protocol === "file:" ? sample.src.replace(/^(video|images)\//, "media/") : sample.src;
-}
 function posterOf(sample) {
   return "assets/posters/" + sample.src.split("/").slice(1).join("-").replace(/\.[^.]+$/, ".jpg");
 }
@@ -381,7 +378,7 @@ function videoCard(clip) {
   video.width = 832;
   video.height = 480;
   video.setAttribute("aria-label", `${comparisonModelLabel(clip.label)} output`);
-  video.src = mediaUrl(clip);
+  video.src = clip.src;
   video.poster = posterOf(clip);
 
   // A viewport pause should resume on return, but a manual pause should not.
@@ -447,9 +444,9 @@ function imageCard(sample) {
   const card = imageSampleTemplate.content.firstElementChild.cloneNode(true);
   const link = card.querySelector("a");
   const img = card.querySelector("img");
-  link.href = mediaUrl(sample);
+  link.href = sample.src;
   link.dataset.title = sample.label;
-  img.src = mediaUrl(sample);
+  img.src = sample.src;
   img.alt = `${sample.label} output`;
   return card;
 }

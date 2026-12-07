@@ -423,16 +423,6 @@ footer {padding-block:24px;border-top:1px solid var(--line);font-size:14px}
 .abstract-highlights p {margin-top: 8px;color: var(--ink);font-size: 15px;line-height: 1.6}
 .abstract-highlights .abstract-metric {display: flex;align-items: baseline;flex-wrap: wrap;gap: 4px 8px;color: var(--highlight-ink);font-weight: 600}
 .abstract-metric strong {font-size: 26px;line-height: 1.2;font-variant-numeric: tabular-nums}
-@media (min-width: 1500px) {
-  .abstract-section .prose {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(24px, 3vw, 64px);
-    max-width: none;
-    font-size: clamp(17px, .82vw, 19px);
-  }
-  .abstract-section .prose p + p {margin-top: 0}
-}
 @media (max-width: 680px) {
   .abstract-section .prose {font-size: 16px}
   .abstract-highlights {grid-template-columns: 1fr;gap: 12px;margin-top: 22px}

@@ -1,0 +1,72 @@
+01_Decoupled-DMD.jpg	There is a clock on a pole next to the ocean.
+01_DMAD.jpg	There is a clock on a pole next to the ocean.
+01_DMD2.jpg	There is a clock on a pole next to the ocean.
+01_Ours.jpg	There is a clock on a pole next to the ocean.
+02_Decoupled-DMD.jpg	A bird holding an object in it's beak next to shrubbery.
+02_DMAD.jpg	A bird holding an object in it's beak next to shrubbery.
+02_DMD2.jpg	A bird holding an object in it's beak next to shrubbery.
+02_Ours.jpg	A bird holding an object in it's beak next to shrubbery.
+03_Decoupled-DMD.jpg	A person on a field throwing a Frisbee by a kid.
+03_DMAD.jpg	A person on a field throwing a Frisbee by a kid.
+03_DMD2.jpg	A person on a field throwing a Frisbee by a kid.
+03_Ours.jpg	A person on a field throwing a Frisbee by a kid.
+04_Decoupled-DMD.jpg	A smiling guy with a very funny looking hat of bananas.
+04_DMAD.jpg	A smiling guy with a very funny looking hat of bananas.
+04_DMD2.jpg	A smiling guy with a very funny looking hat of bananas.
+04_Ours.jpg	A smiling guy with a very funny looking hat of bananas.
+06_DMAD.jpg	Two people holding umbrellas walk through a park.
+06_DMD2.jpg	Two people holding umbrellas walk through a park.
+06_Decoupled-DMD.jpg	Two people holding umbrellas walk through a park.
+06_Ours.jpg	Two people holding umbrellas walk through a park.
+07_DMAD.jpg	A small dog sits inside of a small cart.
+07_DMD2.jpg	A small dog sits inside of a small cart.
+07_Decoupled-DMD.jpg	A small dog sits inside of a small cart.
+07_Ours.jpg	A small dog sits inside of a small cart.
+08_DMAD.jpg	The photographer is taking a picture of the vase and flowers.
+08_DMD2.jpg	The photographer is taking a picture of the vase and flowers.
+08_Decoupled-DMD.jpg	The photographer is taking a picture of the vase and flowers.
+08_Ours.jpg	The photographer is taking a picture of the vase and flowers.
+09_DMAD.jpg	Three cows grazing in a field of green grass.
+09_DMD2.jpg	Three cows grazing in a field of green grass.
+09_Decoupled-DMD.jpg	Three cows grazing in a field of green grass.
+09_Ours.jpg	Three cows grazing in a field of green grass.
+10_DMAD.jpg	A harbor with various boats and people walking up stairs.
+10_DMD2.jpg	A harbor with various boats and people walking up stairs.
+10_Decoupled-DMD.jpg	A harbor with various boats and people walking up stairs.
+10_Ours.jpg	A harbor with various boats and people walking up stairs.
+11_DMAD.jpg	There are two men standing on a mountain with a dog.
+11_DMD2.jpg	There are two men standing on a mountain with a dog.
+11_Decoupled-DMD.jpg	There are two men standing on a mountain with a dog.
+11_Ours.jpg	There are two men standing on a mountain with a dog.
+12_DMAD.jpg	A first birthday cake with a train and stars.
+12_DMD2.jpg	A first birthday cake with a train and stars.
+12_Decoupled-DMD.jpg	A first birthday cake with a train and stars.
+12_Ours.jpg	A first birthday cake with a train and stars.
+14_DMAD.jpg	An airplane flies by a bicycle leaned up against a bench.
+14_DMD2.jpg	An airplane flies by a bicycle leaned up against a bench.
+14_Decoupled-DMD.jpg	An airplane flies by a bicycle leaned up against a bench.
+14_Ours.jpg	An airplane flies by a bicycle leaned up against a bench.
+15_DMAD.jpg	A man and a dog riding in the cab of a pickup truck.
+15_DMD2.jpg	A man and a dog riding in the cab of a pickup truck.
+15_Decoupled-DMD.jpg	A man and a dog riding in the cab of a pickup truck.
+15_Ours.jpg	A man and a dog riding in the cab of a pickup truck.
+16_DMAD.jpg	A silver train riding on a track during sunset time.
+16_DMD2.jpg	A silver train riding on a track during sunset time.
+16_Decoupled-DMD.jpg	A silver train riding on a track during sunset time.
+16_Ours.jpg	A silver train riding on a track during sunset time.
+17_DMAD.jpg	A black and white small dog sitting next to a brown and white small dog.
+17_DMD2.jpg	A black and white small dog sitting next to a brown and white small dog.
+17_Decoupled-DMD.jpg	A black and white small dog sitting next to a brown and white small dog.
+17_Ours.jpg	A black and white small dog sitting next to a brown and white small dog.
+18_DMAD.jpg	A dog is about to catch a frisbee in his mouth.
+18_DMD2.jpg	A dog is about to catch a frisbee in his mouth.
+18_Decoupled-DMD.jpg	A dog is about to catch a frisbee in his mouth.
+18_Ours.jpg	A dog is about to catch a frisbee in his mouth.
+19_DMAD.jpg	An old stop sign with cracked paint on a street corner.
+19_DMD2.jpg	An old stop sign with cracked paint on a street corner.
+19_Decoupled-DMD.jpg	An old stop sign with cracked paint on a street corner.
+19_Ours.jpg	An old stop sign with cracked paint on a street corner.
+20_DMAD.jpg	A parking lot sign in front of a big building.
+20_DMD2.jpg	A parking lot sign in front of a big building.
+20_Decoupled-DMD.jpg	A parking lot sign in front of a big building.
+20_Ours.jpg	A parking lot sign in front of a big building.

@@ -409,7 +409,7 @@ footer {padding-block:24px;border-top:1px solid var(--line);font-size:14px}
 #editor-group:not(:disabled) {border-color: var(--accent);background: var(--wash);color: var(--accent)}
 .abstract-section {background: var(--site-surface)}
 .abstract-section .section-heading {margin-bottom: 0}
-.abstract-section .prose {max-width: 100ch;margin-top: 18px;font-size: 17px;line-height: 1.75;text-align: justify}
+.abstract-section .prose {max-width: none;margin-top: 18px;font-size: 17px;line-height: 1.75;text-align: justify}
 .abstract-amber {--highlight-ink: #855618;--highlight-edge: #d89630;--highlight-bg: #fdf8ee}
 .abstract-teal {--highlight-ink: #176557;--highlight-edge: #3a9986;--highlight-bg: #eff8f5}
 .abstract-blue {--highlight-ink: #2a5592;--highlight-edge: #5b86c7;--highlight-bg: #f1f5fc}
